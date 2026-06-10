@@ -12,8 +12,9 @@ SELECT
     company_dim.name AS company_name,
     job_location,
     job_schedule_type,
-    salary_year_avg,
-    job_posted_date
+    salary_year_avg
+    --EXTRACT(MONTH FROM job_posted_date) AS month,
+	--EXTRACT(YEAR FROM job_posted_date) AS year
 FROM
     job_postings_fact
 LEFT JOIN
@@ -21,7 +22,9 @@ LEFT JOIN
 WHERE
     job_title_short = 'Data Analyst' AND
     job_location = 'Anywhere' AND
-    salary_year_avg IS NOT NULL
+    --company_dim.name != 'Akraya Inc' AND
+    salary_year_avg IS NOT NULL AND 
+    EXTRACT(YEAR FROM job_posted_date) = 2025
 ORDER BY
     salary_year_avg DESC
-LIMIT 10
+LIMIT 10;

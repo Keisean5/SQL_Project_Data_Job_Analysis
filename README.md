@@ -53,6 +53,20 @@ ORDER BY
 LIMIT 10;
 ```
 
+### Key Insights
+
+- The highest-paying remote Data Analyst positions were concentrated in technology and financial services companies.
+- Several roles offered salaries exceeding $150,000 annually, demonstrating the significant earning potential within the analytics field.
+- The top-paying positions often extended beyond traditional reporting responsibilities and included strategic analytics, analytics engineering, and specialized data functions.
+- Companies managing large-scale data ecosystems appeared willing to pay premium salaries for candidates with advanced analytical and technical skills.
+- Salary distribution showed that a small number of positions significantly outperformed the rest of the market, indicating the presence of highly specialized analytics roles.
+- Higher-paying opportunities frequently required a combination of technical expertise, business knowledge, and the ability to influence strategic decision-making.
+- The data suggests that career progression from Data Analyst to Senior Analyst or Analytics Engineer can substantially increase earning potential.
+
+![Top Paying Roles](assets\top_paying_jobs.png)
+
+_Bar graph visualizing the salary for the top 10 salaries for data analysts; ChatGPT generated this graph from my SQL query results_
+
 ### 2. Skills for Top Paying Jobs
 
 To understand what skills are required for the top-paying jobs, I joined the job postings with the skills data, providing insights into what employers value for high-compensation roles.
@@ -90,6 +104,20 @@ ORDER BY
 
 ```
 
+### Key Insights
+
+- SQL appeared in the majority of top-paying jobs, reinforcing its role as the foundational skill for high-income analytics positions.
+- Tableau was one of the most frequently requested visualization tools, demonstrating the importance of communicating data-driven insights effectively.
+- Python consistently appeared among the highest-paying roles, reflecting the growing demand for automation, advanced analytics, and data processing capabilities.
+- Power BI, Oracle, and Snowflake were commonly associated with high-paying positions, highlighting the value of business intelligence and cloud data technologies.
+- Employers offering the highest salaries often sought candidates with a combination of technical, analytical, and communication skills.
+- Specialized technologies such as BigQuery, Redshift, and Snowflake appeared in several premium-paying roles, indicating increasing adoption of cloud-based data platforms.
+- The most lucrative opportunities typically required expertise across multiple tools rather than proficiency in a single technology.
+
+![Top Paying Jobs Skills](assets\stop_paying_jobs_skills.png)
+
+_Bar graph visualizing the skills of the top 10 salaries for data analysts; ChatGPT generated this graph from my SQL query results_
+
 ### 3. In-Demand Skills for Data Analysts
 
 This query helped identify the skills most frequently requested in job postings, directing focus to areas with high demand.
@@ -114,6 +142,24 @@ LIMIT 5;
 
 ```
 
+| Skill    | Demand Count |
+| -------- | -----------: |
+| SQL      |       16,082 |
+| Python   |       10,386 |
+| Excel    |        9,849 |
+| Tableau  |        8,704 |
+| Power BI |        6,300 |
+
+### Key Insights
+
+- SQL was the most in-demand skill in the dataset, appearing in **16,082 job postings**, reinforcing its position as the foundation of modern data analytics.
+- Python ranked second with **10,386 postings**, highlighting the growing demand for analysts who can automate workflows, clean data, and perform advanced analysis.
+- Excel remained one of the most requested tools with **9,849 postings**, demonstrating its continued importance in business reporting and decision-making.
+- Data visualization skills were highly valued, with **Tableau (8,704)** and **Power BI (6,300)** appearing frequently across job postings, emphasizing the need for analysts to communicate insights effectively.
+- The top five skills—SQL, Python, Excel, Tableau, and Power BI—represent the complete analytics workflow, from data extraction and transformation to visualization and business reporting.
+- The data suggests that employers are increasingly seeking analysts with a combination of technical, analytical, and communication skills rather than expertise in a single tool.
+- SQL, Python, and Tableau emerged as the strongest core skill stack due to their high demand and broad applicability across industries.
+
 ### 4. Skills Based on Salary
 
 Exploring the average salaries associated with different skills revealed which skills are the highest paying.
@@ -137,6 +183,42 @@ ORDER BY
   avg_salary DESC;
 
 ```
+
+| Skill         | Average Salary |
+| ------------- | -------------: |
+| TypeScript    |       $445,000 |
+| GraphQL       |       $264,000 |
+| Bitbucket     |       $189,155 |
+| Trello        |       $171,396 |
+| Node.js       |       $170,813 |
+| PySpark       |       $161,971 |
+| Couchbase     |       $160,515 |
+| Perl          |       $158,000 |
+| DataRobot     |       $155,486 |
+| Swift         |       $153,750 |
+| Atlassian     |       $152,145 |
+| Scala         |       $152,052 |
+| Watson        |       $147,758 |
+| Elasticsearch |       $145,000 |
+| Kubernetes    |       $141,985 |
+| Zoom          |       $139,029 |
+| Splunk        |       $130,000 |
+| Asana         |       $128,538 |
+| Notion        |       $125,000 |
+| Jira          |       $123,447 |
+| Unreal Engine |       $120,000 |
+| Shell         |       $119,058 |
+| Go            |       $118,753 |
+| Databricks    |       $117,633 |
+| C             |       $117,469 |
+
+### Key Findings
+
+- TypeScript appeared as the highest-paying skill in the dataset with an average salary of **$445,000**.
+- Cloud, infrastructure, and engineering-focused technologies such as **Kubernetes**, **Databricks**, **PySpark**, and **Elasticsearch** were associated with salaries above **$140,000**.
+- Collaboration and productivity platforms including **Jira**, **Notion**, **Asana**, and **Atlassian** appeared in several high-paying roles, highlighting the importance of cross-functional business and project management skills.
+- Big data technologies such as **PySpark** and **Databricks** continue to command premium salaries due to increasing demand for large-scale data processing.
+- Many of the highest-paying skills are specialized technologies with lower overall demand, suggesting that they are valuable for career specialization after building a strong foundation in SQL, Python, Tableau, and Power BI.
 
 ### 5. Most Optimal Skills to Learn
 
@@ -191,17 +273,56 @@ LIMIT 10;
 
 ```
 
-Each query not only served to answer a specific question but also to improve my understanding of SQL and database analysis. Through this project, I learned to leverage SQL's powerful data manipulation capabilities to derive meaningful insights from complex datasets.
+| Skill      | Demand Count | Average Salary |
+| ---------- | -----------: | -------------: |
+| SQL        |          820 |        $99,217 |
+| Python     |          508 |        $98,671 |
+| Tableau    |          500 |       $100,093 |
+| Excel      |          467 |        $87,975 |
+| R          |          288 |        $98,756 |
+| Power BI   |          280 |        $91,958 |
+| Looker     |          125 |        $93,223 |
+| SAS        |          115 |        $93,933 |
+| Snowflake  |           78 |       $106,715 |
+| Oracle     |           70 |       $107,190 |
+| Jira       |           68 |       $123,447 |
+| SQL Server |           66 |       $100,103 |
+| Sheets     |           53 |        $84,824 |
+| Go         |           46 |       $118,753 |
+| Redshift   |           45 |        $79,222 |
+| SharePoint |           44 |        $84,191 |
+| VBA        |           40 |        $92,270 |
+| Zoom       |           39 |       $139,029 |
+
+### Key Insights
+
+- SQL offered the strongest combination of demand and salary, making it the most valuable skill for aspiring Data Analysts.
+- Python and Tableau demonstrated an excellent balance of market demand and earning potential, reinforcing their importance in a modern analytics skill stack.
+- Excel remained one of the most requested skills despite offering lower average salaries, highlighting its continued relevance in business environments.
+- Specialized technologies such as Snowflake and Oracle were associated with higher salaries but appeared in significantly fewer job postings.
+- The data suggests that analysts should first focus on high-demand foundational skills before pursuing niche technologies that offer salary premiums.
+- Skills with the highest salaries were not always the most in-demand, emphasizing the importance of balancing employability with compensation potential.
+- SQL, Python, and Tableau emerged as the strongest overall skill combination due to their broad industry adoption and consistent demand.
+
+Each query not only served to answer a specific question but also strengthened my understanding of SQL and data analysis. Through this project, I learned how to use SQL to join datasets, aggregate data, and uncover meaningful insights about the Data Analyst job market. By analyzing salary trends, skill demand, and job requirements, I was able to identify which skills provide the greatest value for aspiring data professionals.
 
 # Insights
 
 From the analysis, several general insights emerged:
 
-1. **Top-Paying Data Analyst Jobs**: The highest-paying jobs for data analysts that allow remote work offer a wide range of salaries, the highest at $650,000!
-2. **Skills for Top-Paying Jobs**: High-paying data analyst jobs require advanced proficiency in SQL, suggesting it’s a critical skill for earning a top salary.
-3. **Most In-Demand Skills**: SQL is also the most demanded skill in the data analyst job market, thus making it essential for job seekers.
-4. **Skills with Higher Salaries**: Specialized skills, such as SVN and Solidity, are associated with the highest average salaries, indicating a premium on niche expertise.
-5. **Optimal Skills for Job Market Value**: SQL leads in demand and offers for a high average salary, positioning it as one of the most optimal skills for data analysts to learn to maximize their market value.
+1. **Top-Paying Remote Data Analyst Jobs**: The highest-paying remote data analyst roles were concentrated in technology and finance, with specialized analytics positions offering salaries up to $445,000.
+
+2. **Skills for Top-Paying Jobs**: SQL, Tableau, and Python were the most frequently requested skills among the highest-paying data analyst positions.
+
+3. **Most In-Demand Skills**: SQL was the most sought-after skill in the job market, followed by Python, Excel, Tableau, and Power BI.
+
+4. **Top-Paying Skills**: Specialized technologies such as TypeScript, GraphQL, PySpark, and Databricks were associated with the highest average salaries.
+
+5. **Optimal Skills for Job Market Value**: SQL, Python, and Tableau offered the strongest combination of job demand and earning potential.
+
+6. **The Most Effective Analytics Skill Stack**: A foundation in SQL, Python, and Tableau provides the strongest skill set for aspiring Data Analysts.
+
+7. **Data-Driven Career Development**: The most valuable skills balance both market demand and salary potential rather than focusing solely on the highest-paying technologies.
 
 # What I Learned
 

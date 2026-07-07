@@ -114,7 +114,7 @@ ORDER BY
 - Specialized technologies such as BigQuery, Redshift, and Snowflake appeared in several premium-paying roles, indicating increasing adoption of cloud-based data platforms.
 - The most lucrative opportunities typically required expertise across multiple tools rather than proficiency in a single technology.
 
-![Top Paying Jobs Skills](assets\stop_paying_jobs_skills.png)
+![Top Paying Jobs Skills](assets\top_paying_jobs_skills.png)
 
 _Bar graph visualizing the skills of the top 10 salaries for data analysts; ChatGPT generated this graph from my SQL query results_
 

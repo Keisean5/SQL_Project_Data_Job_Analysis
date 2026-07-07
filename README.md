@@ -63,7 +63,7 @@ LIMIT 10;
 - Higher-paying opportunities frequently required a combination of technical expertise, business knowledge, and the ability to influence strategic decision-making.
 - The data suggests that career progression from Data Analyst to Senior Analyst or Analytics Engineer can substantially increase earning potential.
 
-![Top Paying Roles](assets\top_paying_jobs.png)
+![Top Paying Roles](assets/top_paying_jobs_skills.png)
 
 _Bar graph visualizing the salary for the top 10 salaries for data analysts; ChatGPT generated this graph from my SQL query results_
 
@@ -114,7 +114,7 @@ ORDER BY
 - Specialized technologies such as BigQuery, Redshift, and Snowflake appeared in several premium-paying roles, indicating increasing adoption of cloud-based data platforms.
 - The most lucrative opportunities typically required expertise across multiple tools rather than proficiency in a single technology.
 
-![Top Paying Jobs Skills](assets\top_paying_jobs_skills.png)
+![Top Paying Jobs Skills](assets/top_paying_jobs_skills.png)
 
 _Bar graph visualizing the skills of the top 10 salaries for data analysts; ChatGPT generated this graph from my SQL query results_
 
